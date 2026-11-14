@@ -1,27 +1,22 @@
-# Python-generated files
-__pycache__/
-*.py[oc]
-build/
-dist/
-wheels/
-*.egg-info
+# Environment variables
+.env
 
-# Virtual environments
-#.venv
-# Ignore Python virtual environment
-myenv/
+# Python environment
+.venv/
 venv/
-.env/
-
-# Ignore data, cache, and build folders
 __pycache__/
 *.pyc
-*.pyo
-*.pyd
-*.log
-data/
-notebooks/
-*.sqlite3
 
-# VS Code settings
-.vscode/
+# Dataset and audio files
+data/
+*.wav
+*.mp3
+
+# Model files
+*.pt
+*.pth
+*.bin
+*.safetensors
+
+# Jupyter
+.ipynb_checkpoints/
